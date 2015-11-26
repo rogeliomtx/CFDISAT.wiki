@@ -58,3 +58,4 @@ _(Se necesitan ejemplos para pruebas)_
 * Tipo cambio
 * Moneda
 * Lugar de expedición
+* Folio fiscal _(folio fiscal del comprobante que se hubiese expedido por el valor total del comprobante, tratándose del pago en parcialidades.)_
