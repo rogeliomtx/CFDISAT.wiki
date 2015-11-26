@@ -31,3 +31,30 @@ _(Se necesitan ejemplos para pruebas)_
 * Descripción
 * Valor unitario
 * Importe
+
+## Impuestos
+* Retenciones
+* Traslados
+* Total impuestos retenidos
+* Total impuestos traslados
+
+## Otros
+* Versión
+* Serie
+* Folio
+* No. Certificado
+* Certificado
+* Fecha
+* Sello
+* Forma de pago
+* Método de pago
+* Condiciones de pago
+* Tipo de comprobante
+* Número de cuenta (En caso de pagar con tarjeta de crédito / débito)
+* Total
+* Subtotal
+* Descuento
+* Motivo descuento
+* Tipo cambio
+* Moneda
+* Lugar de expedición
